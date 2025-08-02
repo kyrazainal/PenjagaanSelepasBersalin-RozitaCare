@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ms">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pakej Penjagaan Selepas Bersalin</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+
+    <body style="background-image: url('background.png'); background-size: cover; background-attachment: fixed;">
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="#home">Halaman Utama</a></li>
+                <li><a href="#services">Servis & Pakej</a></li>
+                <li><a href="#info">Info Lanjutan</a></li>
+                <li><a href="#contact">Tempahan & Pertanyaan</a></li>
+                <li>
+                    <button class="lang-toggle" data-lang="bm">BM</button>
+                    <button class="lang-toggle" data-lang="en">EN</button>
+                </li>
+            </ul>
+        </nav>
+        
+        <section id="home">
+            <h1 class="bordered-title">🌸 Penjagaan Selepas Bersalin 🌸</h1>
+            <p class="lang-bm">Rawatan tradisional untuk ibu dan bayi selepas bersalin</p>
+            <p class="lang-en hidden">Traditional care for mother & baby after childbirth</p>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <section id="services">
+            <h2 class="lang-bm">🌸 Pakej Penjagaan 🌸</h2>
+            <h2 class="lang-en hidden">🌸 Postnatal Packages 🌸</h2>
+
+            <div class="package-flex">
+                <div class="package-card">
+                    <img src="asasbm.png" alt="Pakej Asas" class="package-img">
+                    <p class="lang-bm">Pakej Asas</p>
+                    <p class="lang-en hidden">Basic Package</p>
+                </div>
+                <div class="package-card">
+                    <img src="standardbm.png" alt="Pakej Standard" class="package-img">
+                    <p class="lang-bm">Pakej Standard</p>
+                    <p class="lang-en hidden">Standard Package</p>
+                </div>
+                <div class="package-card">
+                    <img src="premiumbm.png" alt="Pakej Premium" class="package-img">
+                    <p class="lang-bm">Pakej Premium</p>
+                    <p class="lang-en hidden">Premium Package</p>
+                </div>
+                <div class="package-card">
+                    <img src="duobm.png" alt="Pakej Duo" class="package-img">
+                    <p class="lang-bm">Pakej Duo</p>
+                    <p class="lang-en hidden">Duo Package</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <section id="info">
+            <h2 class="lang-bm">🌸 Info Lanjutan 🌸</h2>
+            <h2 class="lang-en hidden">🌸 More Info 🌸</h2>
+
+            <div class="info-buttons">
+                <button class="info-btn" onclick="toggleInfo('siapa')">
+                    <span class="lang-bm">Siapa Saya</span>
+                    <span class="lang-en hidden">About Me</span>
+                </button>
+                <button class="info-btn" onclick="toggleInfo('mengapa')">
+                    <span class="lang-bm">Mengapa Pilih Saya</span>
+                    <span class="lang-en hidden">Why Choose Me</span>
+                </button>
+                <button class="info-btn" onclick="toggleInfo('penjelasan')">
+                    <span class="lang-bm">Penjelasan Servis</span>
+                    <span class="lang-en hidden">Service Details</span>
+                </button>
+                <button class="info-btn" onclick="toggleInfo('misi')">
+                    <span class="lang-bm">Misi Kami</span>
+                    <span class="lang-en hidden">Our Mission</span>
+                </button>
+            </div>
+
+            <div class="info-content" id="info-siapa">
+                <p class="lang-bm">Rozita Sulaiman ialah seorang pengamal terapi tradisional selepas bersalin dengan pengalaman lebih 10 tahun. Beliau komited membantu ibu pulih secara semula jadi melalui rawatan tradisional Melayu yang selamat dan berkesan.</p>
+                <p class="lang-en hidden">Rozita Sulaiman is a traditional postnatal therapist with over 10 years of experience. She is committed to helping mothers recover physically and emotionally through natural, time-tested Malay practices.</p>
+            </div>
+            <div class="info-content" id="info-mengapa">
+                <p class="lang-bm">✅ Teknik rawatan tradisional & selamat
+                    ✅ Bahan segar & semula jadi
+                    ✅ Servis ke rumah (KL & Selangor)
+                    ✅ Penjagaan ibu & bayi
+                    ✅ Harga mampu milik</p>
+                <p class="lang-en hidden">✅ Traditional & safe healing techniques
+                    ✅ Fresh & natural ingredients
+                    ✅ Home service (KL & Selangor)
+                    ✅ Care for both mother & baby
+                    ✅ Affordable & friendly pricing</p>
+            </div>
+            <div class="info-content" id="info-penjelasan">
+                <p class="lang-bm">🤲 Urutan Tradisional: Urutan ini membantu melancarkan peredaran darah, melegakan lenguh badan, membuang angin, dan mempercepatkan pemulihan fizikal ibu selepas bersalin.
+                    🌿 Bertungku: Besi atau batu panas dibalut kain bersama herba lalu ditekan ke badan. Ia membantu mengecutkan rahim, buang angin, dan melancarkan darah nifas.
+                    🧖‍♀ Bertangas: Rawatan wap herba ke kawasan peranakan untuk membersihkan rahim, mengurangkan keputihan, menyerap toksin dan melancarkan aliran darah. Ibu akan berasa lebih ringan dan segar.
+                    🩹 Berbengkung: Kain bengkung dililit di bahagian perut untuk mengecutkan rahim, menyokong otot perut dan membantu ibu kembali ke bentuk badan yang asal.
+                    🌸 Pilis & Param: Pilis disapu di dahi untuk elak pening dan angin masuk ke kepala. Param pula disapu pada badan untuk menghangatkan tubuh dan membuang angin.
+                    🛁 Mandi Herba: Mandi air rebusan daun herba seperti serai wangi, daun pandan, dan halia. Ia menyegarkan badan, mengurangkan lenguh dan mempercepatkan pemulihan luka bersalin.
+                    👶 Penjagaan Bayi: Termasuk urutan bayi, mandi herba, sapuan minyak telon, dan penjagaan pusat bayi. Membantu tidur lena, kurangkan kembung, dan kuatkan sistem imun bayi.</p>
+                <p class="lang-en hidden">🤲 Traditional Postnatal Massage: This massage improves blood circulation, relieves muscle tension, and accelerates the mother’s physical recovery. It also helps expel wind and reduce postpartum fatigue and stress.
+                    🌿 Hot Compress (Bertungku): A heated stone or iron wrapped with cloth and herbs is gently pressed on the body to remove wind, shrink the uterus, and improve blood circulation.
+                    🧖‍♀ Herbal Steam (Bertangas): This is a vaginal steam using herbal vapors to cleanse the womb, remove discharge, absorb toxins, and prevent internal infections. It also helps mothers feel refreshed and rebalanced.
+                    🩹 Belly Binding (Berbengkung): Special cloth is tied around the abdomen to help shrink the uterus and support the abdominal muscles. It also aids mothers in regaining their pre-pregnancy shape more effectively.
+                    🌸 Pilis & Param: Pilis is applied on the forehead to relieve dizziness and prevent wind from entering the head. Param is a body paste to warm the body, eliminate wind, and restore energy.
+                    🛁 Herbal Bath: Made from boiled herbs such as lemongrass, pandan leaves, and ginger leaves. It helps refresh the body, reduce muscle aches, promote wound healing, and uplift the mother’s spirit.
+                    👶 Newborn Care: Includes baby bathing, baby massage, applying telon oil, and navel care. It helps the baby sleep better, reduces bloating, and strengthens the baby's natural immunity.</p>
+            </div>
+            <div class="info-content" id="info-misi">
+                <p class="lang-bm">Misi kami adalah untuk membantu ibu-ibu kembali sihat, bertenaga dan yakin selepas bersalin.</p>
+                <p class="lang-en hidden">Our mission is to help mothers regain health, energy, and confidence after childbirth.</p>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <section id="contact">
+            <h2 class="bordered-title">📞 Tempahan & Pertanyaan</h2>
+            <p class="lang-bm">Untuk tempahan, sila WhatsApp <strong>0146615460</strong> (Rozita Sulaiman) <a href="https://wa.me/60146615460?text=Assalamualaikum%2FSalam%20Sejahtera.%20Boleh%20saya%20tahu%20tentang%20Pakej%20Penjagaan%20Selepas%20Bersalin%20yang%20dibuat%20oleh%20Rozita%20Sulaiman." target="_blank"> WhatsApp Kami Sekarang! </a></p>
+            <p class="lang-en hidden">For booking, please WhatsApp <strong>0146615460</strong> (Rozita Sulaiman) <a href="https://wa.me/60146615460?text=Assalamualaikum%2FSalam%20Sejahtera.%20Boleh%20saya%20tahu%20tentang%20Pakej%20Penjagaan%20Selepas%20Bersalin%20yang%20dibuat%20oleh%20Rozita%20Sulaiman." target="_blank"> WhatsApp Us Now!</a></p>
+        </section>
+    </body>
+</html>
